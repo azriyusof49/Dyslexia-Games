@@ -640,7 +640,12 @@
         });
 
         let music = document.getElementById("bgMusic");
-        music.volume = 0.05; // 20% volume
+        music.volume = 0.15; // 20% volume
+        window.addEventListener("click", () => {
+            const music = document.getElementById("bgMusic");
+            music.volume = 0.15;
+            music.play();
+        });
     </script>
 </body>
 </html>
